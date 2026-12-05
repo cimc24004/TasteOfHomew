@@ -8,6 +8,7 @@
 
 個人制作で、企画、Unityでのゲーム実装、3Dモデル制作、レベルデザイン、Steamでの販売まで担当しました。Nintendo Switchへの移植時には、実機でUnityのMemory Profilerを使ってメモリ使用状況を確認し、描画設定やオブジェクトの表示範囲を見直しました。　生成AI Geminiを使用して開発しました。 
 
+12/05 Claudeでリファクタリング済み。
 ## 使用技術
 
 Unity 6.2（6000.2.0f1） / C# / URP / Input System / Cinemachine / Timeline
